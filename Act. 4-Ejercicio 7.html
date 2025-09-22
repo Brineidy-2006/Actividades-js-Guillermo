@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculo de descuento en compras</title>
+</head>
+<body>
+  <script>
+    let valorCompra = parseFloat(prompt("Ingrese el valor de la compra:"));
+
+    if (valorCompra > 450000) {
+      let descuento = valorCompra * 0.10;
+      let totalPagar = valorCompra - descuento;
+      document.write("El total a pagar con descuento es: " + totalPagar.toFixed(0));
+    } else {
+      document.write("El total a pagar es: " + valorCompra.toFixed(0));
+    }
+  </script>
+</body>
+</html>

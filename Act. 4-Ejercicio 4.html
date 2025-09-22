@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promedio de notas</title>
+</head>
+<body>
+    <script>
+        let nota1 = parseFloat(prompt("Ingrese la nota 1:"));
+        let nota2 = parseFloat(prompt("Ingrese la nota 2:"));
+        let nota3 = parseFloat(prompt("Ingrese la nota 3:"));
+        let nota4 = parseFloat(prompt("Ingrese la nota 4:"));
+
+        let promedio = (nota1 + nota2 + nota3 + nota4) / 4;
+
+        if (promedio >= 3) {
+            alert("El estudiante aprobó el semestre con promedio: " + promedio.toFixed(2));
+        } else {
+            alert("El estudiante reprobó el semestre con promedio: " + promedio.toFixed(2));
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculo del costo de Parqueadero</title>
+</head>
+<body>
+  <h1>Calculadora de Parqueadero</h1>
+
+  <script>
+    let vehiculo = prompt("Ingrese el tipo de vehículo (Carro o Moto):").toLowerCase();
+    let horas = parseInt(prompt("Ingrese el número de horas:"));
+
+    if (vehiculo === "carro") {
+      let tarifaCarro = 2000;
+      let totalCarro = tarifaCarro * horas;
+      document.write("El total a pagar por el carro es: " + totalCarro);
+    } 
+    else if (vehiculo === "moto") {
+      let tarifaMoto = 1000;
+      let totalMoto = tarifaMoto * horas;
+      document.write("El total a pagar por la moto es: " + totalMoto);
+    } 
+    else {
+      document.write("Tipo de vehículo no válido.");
+    }
+  </script>
+</body>
+</html>

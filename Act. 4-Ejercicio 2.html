@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayor y menor valor</title>
+</head>
+<body>
+    <script>
+        let numero1 = prompt("Ingrese el primer número:");
+        let numero2 = prompt("Ingrese el segundo número:");
+        let numero3 = prompt("Ingrese el tercer número:");
+
+        let mayor = Math.max(numero1, numero2, numero3);
+        let menor = Math.min(numero1, numero2, numero3);
+
+        if (numero1 == numero2 && numero1 == numero3) {
+            document.write("Los números son iguales");
+        } else {
+            document.write("El número mayor es: " + mayor + "<br>");
+            document.write("El número menor es: " + menor);
+        }
+    </script>
+</body>
+</html>

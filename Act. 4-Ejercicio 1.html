@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinar cual de los dos valores es el mayor</title>
+</head>
+<body>
+    <script>
+        // Pedir los dos valores
+        let A = parseFloat(prompt("Ingrese el primer valor:"));
+        let B = parseFloat(prompt("Ingrese el segundo valor:"));
+
+        // Comparar y mostrar el mayor
+        if (A > B) {
+            document.write("El mayor es: " + A);
+        } else if (B > A) {
+            document.write("El mayor es: " + B);
+        } else {
+            document.write("Ambos valores son iguales: " + A);
+        }
+    </script>
+</body>
+</html>

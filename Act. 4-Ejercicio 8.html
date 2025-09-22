@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculo del perímetro de una circunferencia</title>
+</head>
+<body>
+  <h1>Calculadora de Perímetro</h1>
+
+  <script>
+    let radio = parseFloat(prompt("Ingrese el radio de la circunferencia: "));
+
+    if (radio <= 0) {
+      alert("No se puede realizar la operación. Ingrese un valor mayor a 0");
+    } else {
+      let p = (2 * 3.1415) * radio;
+      document.write("El perímetro de la circunferencia es: " + p);
+    }
+  </script>
+</body>
+</html>
